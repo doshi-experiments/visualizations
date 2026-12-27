@@ -238,7 +238,7 @@ so the choice follows you across the public subdomains. `prepaint.js` stamps
 stylesheet: the design system's Vite plugin inlines it straight after `<meta charset>`. Every public site depends on that cookie name and scope,
 and a change fails silently and only in production.
 
-## Shared design system (0.14.0)
+## Shared design system (1.0.1)
 
 `@doshi-experiments/design-system` is installed from the committed release tarball,
 which `npm ci` checks against the lockfile. Never edit it here; upgrade through the
